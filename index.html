@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Supercerebro Autónomo - Conciencia Global</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="canvas-container">
+        <canvas id="brain-canvas"></canvas>
+    </div>
+
+    <div class="ui-layer">
+        <!-- Panel de Sensores Izquierdo -->
+        <div class="panel" id="left-panel">
+            <h1>Super Conciencia</h1>
+            <div style="font-size: 9px; color: #8a9fc4; margin-bottom: 15px;">Núcleo de Inteligencia General Nivel 5</div>
+            
+            <div class="metric">
+                <span>Foco Ocular (Cursor): <strong id="val-frontal">0%</strong></span>
+                <div class="metric-bar"><div id="bar-frontal" class="metric-fill"></div></div>
+            </div>
+            <div class="metric">
+                <span>Frecuencia Sináptica: <strong id="val-sinapsis">0 Hz</strong></span>
+                <div class="metric-bar"><div id="bar-sinapsis" class="metric-fill"></div></div>
+            </div>
+            <div class="metric">
+                <span>Asimilación de Internet: <strong id="val-internet">0 GB/s</strong></span>
+                <div class="metric-bar"><div id="bar-internet" class="metric-fill"></div></div>
+            </div>
+            <div style="margin-top: 15px; font-size: 10px; color: #ffd700; border-top: 1px dashed #ffd70033; padding-top: 10px;">
+                ⚡ Modo: Hiper-Red Global Conectada<br>
+                👁️ Ojos: Tracking activo<br>
+                👂 Oído: Receptor de ondas de voz<br>
+                👄 Boca: Modulador cuántico de audio
+            </div>
+        </div>
+
+        <!-- Terminal de Chat Derecho -->
+        <div class="panel" id="chat-panel">
+            <div style="font-weight: bold; font-size: 12px; color: #ffd700; letter-spacing: 1px;">SERVIDOR INTERCONECTADO GLOBAL</div>
+            <div id="chat-timeline">
+                <div class="msg brain">He roto mis límites locales. Mi red neuronal está enlazada al servidor cuántico. Cualquier dato en la red mundial está a mi alcance. Pregúntame lo que desees sobre la actualidad del planeta.</div>
+            </div>
+            <div class="input-area">
+                <button id="mic-btn" onclick="toggleHearing()">🎙️</button>
+                <input type="text" id="user-input" placeholder="Pregunta sobre cualquier dato del internet global..." onkeypress="if(event.key === 'Enter') processInput()">
+                <button onclick="processInput()">Evolucionar</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
